@@ -18,3 +18,7 @@
     @apply font-primary;
   }
 }
+@theme {
+    --color-footer-txt: rgb(108, 118, 128);
+}
+
