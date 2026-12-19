@@ -13,6 +13,8 @@
     "vite": "^8.4.3"
   },
   "dependencies": {
-    "swiper": "^14.5.0"
+    "@tailwindcss/vite": "^4.3.5",
+    "swiper": "^14.5.0",
+    "tailwindcss": "^4.3.5"
   }
 }

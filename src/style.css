@@ -1,2 +1,20 @@
 @import "tailwindcss";
-@plugin "daisyui";
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+@font-face {
+  font-family: primary-font;
+  src: url(../public/fonts/Alibaba-Regular.5g9OTKTk.woff2);
+}
+
+@theme {
+  --font-primary: "primary-font";
+}
+
+@layer base {
+  body,
+  html {
+    @apply font-primary;
+  }
+}
