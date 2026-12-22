@@ -21,6 +21,3 @@
 @theme {
   --color-footer-txt: rgb(108, 118, 128);
 }
-* {
-  outline: 1px dashed yellowgreen;
-}
