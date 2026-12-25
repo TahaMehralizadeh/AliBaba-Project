@@ -18,3 +18,8 @@
     @apply font-primary;
   }
 }
+@layer component {
+  .tabs {
+    @apply w-36 h-full flex flex-col justify-end items-center gap-1 cursor-pointer hover:text-blue-500 transition-all after:content-[''] after:h-1.5 hover:after:content-[''] hover:after:w-10/10 hover:after:h-1.5 hover:after:rounded-t-md hover:after:bg-blue-500 
+  }
+}
